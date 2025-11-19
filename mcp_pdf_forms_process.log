@@ -1,0 +1,6 @@
+[2025-11-19 12:21:08] [SUCCESS] 获取项目信息: mcp_pdf_forms项目Fork和克隆完成
+[2025-11-19 12:21:50] [SUCCESS] 阅读代码: Python项目，识别到6个工具 - list_pdfs, extract_form_fields, highlight_form_field, render_pdf_page, extract_text, search_text
+[2025-11-19 12:22:09] [SUCCESS] 修改配置文件: 将name改为iflow-mcp_mcp_pdf_forms
+[2025-11-19 12:22:25] [ERROR] 构建项目: hatchling找不到匹配的目录，需要添加packages配置
+[2025-11-19 12:22:56] [SUCCESS] 构建项目: 成功生成wheel包 iflow_mcp_mcp_pdf_forms-0.2.0-py3-none-any.whl
+[2025-11-19 12:24:45] [SUCCESS] 本地测试: FastMCP服务器可以正常启动，包含6个工具(list_pdfs, extract_form_fields, highlight_form_field, render_pdf_page, extract_text, search_text)
